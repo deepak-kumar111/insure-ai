@@ -1,0 +1,9 @@
+{
+  "name": "Copy of ema",
+  "description": "AI-powered First Notice of Loss application with voice reporting, damage analysis, and automated document processing.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation",
+    "camera"
+  ]
+}
